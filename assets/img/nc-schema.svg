@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" font-family="Geist, Segoe UI, Arial, sans-serif">
+<rect width="960" height="460" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3f82c4"/></marker></defs>
+<g font-size="15" fill="#0f1b2d">
+<rect x="20" y="150" width="180" height="80" rx="12" fill="#eef4fb" stroke="#3f82c4"/>
+<text x="110" y="184" text-anchor="middle" font-weight="600">Utilisateur</text>
+<text x="110" y="206" text-anchor="middle" font-size="13" fill="#4a5a70">navigateur, HTTPS (443)</text>
+<rect x="20" y="315" width="180" height="80" rx="12" fill="#eef4fb" stroke="#3f82c4"/>
+<text x="110" y="349" text-anchor="middle" font-weight="600">Administrateur</text>
+<text x="110" y="371" text-anchor="middle" font-size="13" fill="#4a5a70">SSH par clé (22)</text>
+<rect x="20" y="20" width="180" height="62" rx="12" fill="#ffffff" stroke="#9fb4cc" stroke-dasharray="5 4"/>
+<text x="110" y="47" text-anchor="middle" font-weight="600">DuckDNS</text>
+<text x="110" y="67" text-anchor="middle" font-size="13" fill="#4a5a70">résolution du nom</text>
+<rect x="240" y="20" width="700" height="420" rx="16" fill="#f7faff" stroke="#2457e6" stroke-width="2"/>
+<text x="262" y="50" font-weight="700" fill="#2457e6">VM Azure · Ubuntu Server 24.04 LTS</text>
+<text x="262" y="70" font-size="12.5" fill="#4a5a70">2 vCPU, 4 Go de RAM, disque de 30 Go · Belgique Centre</text>
+<rect x="270" y="145" width="200" height="90" rx="12" fill="#ffffff" stroke="#3f82c4"/>
+<text x="370" y="178" text-anchor="middle" font-weight="600">Nginx</text>
+<text x="370" y="198" text-anchor="middle" font-size="13" fill="#4a5a70">reverse proxy</text>
+<text x="370" y="217" text-anchor="middle" font-size="13" fill="#4a5a70">certificat Let's Encrypt</text>
+<rect x="270" y="295" width="200" height="120" rx="12" fill="#ffffff" stroke="#3f82c4"/>
+<text x="370" y="325" text-anchor="middle" font-weight="600">Sécurité de l'hôte</text>
+<text x="370" y="348" text-anchor="middle" font-size="13" fill="#4a5a70">OpenSSH, root désactivé</text>
+<text x="370" y="368" text-anchor="middle" font-size="13" fill="#4a5a70">Fail2ban</text>
+<text x="370" y="388" text-anchor="middle" font-size="13" fill="#4a5a70">Certbot, mises à jour auto</text>
+<rect x="510" y="100" width="410" height="315" rx="14" fill="#eaf7f6" stroke="#2fa6a0" stroke-width="1.5"/>
+<text x="530" y="128" font-weight="700" fill="#1f7f7a">Docker Compose</text>
+<rect x="535" y="150" width="170" height="100" rx="12" fill="#ffffff" stroke="#2fa6a0"/>
+<text x="620" y="184" text-anchor="middle" font-weight="600">Nextcloud 34</text>
+<text x="620" y="205" text-anchor="middle" font-size="13" fill="#4a5a70">conteneur app</text>
+<text x="620" y="225" text-anchor="middle" font-size="13" fill="#4a5a70">écoute en local</text>
+<rect x="730" y="150" width="170" height="100" rx="12" fill="#ffffff" stroke="#2fa6a0"/>
+<text x="815" y="184" text-anchor="middle" font-weight="600">MariaDB 11.8</text>
+<text x="815" y="205" text-anchor="middle" font-size="13" fill="#4a5a70">conteneur db</text>
+<text x="815" y="225" text-anchor="middle" font-size="13" fill="#4a5a70">non exposée</text>
+<rect x="535" y="285" width="365" height="70" rx="12" fill="#ffffff" stroke="#2fa6a0" stroke-dasharray="5 4"/>
+<text x="717" y="314" text-anchor="middle" font-weight="600">Volumes persistants</text>
+<text x="717" y="336" text-anchor="middle" font-size="13" fill="#4a5a70">fichiers Nextcloud et base de données</text>
+<text x="717" y="392" text-anchor="middle" font-size="13" fill="#4a5a70">Mots de passe dans un fichier à accès restreint</text>
+</g>
+<g stroke="#3f82c4" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M200,190 L268,190"/>
+<path d="M200,355 L268,355"/>
+<path d="M470,200 L533,200"/>
+<path d="M705,200 L728,200"/>
+<path d="M620,250 L620,283"/>
+<path d="M815,250 L815,283"/>
+<path d="M110,82 L110,148" stroke-dasharray="4 4"/>
+</g>
+</svg>
