@@ -172,3 +172,14 @@ pre.code code{font:inherit;white-space:pre}
 .contact{padding:40px 22px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* Monogramme et espacements (15/12) */
+.logo{display:inline-flex;align-items:center;gap:10px}.logo img{display:block;border-radius:5px}
+section{padding:88px 0}.hero{padding:120px 0 88px}h2{margin:10px 0 36px}
+.cards{gap:22px}.grid{gap:20px}.card{padding:30px}.box{padding:26px}.job{padding:22px 0}
+.cert{padding:28px}.certs{gap:22px}
+@media(max-width:720px){
+.nav nav{flex-wrap:wrap;overflow:visible;white-space:normal;gap:4px 20px;font-size:15px}
+.nav nav a{padding:6px 0}
+section{padding:68px 0}.hero{padding:72px 0 56px}
+}
