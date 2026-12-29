@@ -219,15 +219,13 @@ a:hover>.more .fl,a:hover .more2 .fl,a:hover>.fl{transform:translateX(6px)}
 .une .card::before{top:-6px;left:-6px;border-width:2px 0 0 2px}
 .une .card::after{bottom:-6px;right:-6px;border-width:0 2px 2px 0}
 .une .card:hover::before,.une .card:hover::after,.une .card:focus-visible::before,.une .card:focus-visible::after{width:72px;height:72px}
-.une .card:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr;column-gap:56px;background:#f2b14c;border-color:#f2b14c;color:#1c2027;padding:48px}
+.une .card:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr;column-gap:56px;padding:48px}
 .une .card:first-child>*{grid-column:2}
-.une .card:first-child>.eyebrow{grid-column:1;color:#1c2027}
+.une .card:first-child>.eyebrow{grid-column:1}
 .une .card:first-child h3{grid-column:1;grid-row:2/5;font-size:clamp(30px,4.2vw,46px);line-height:1.05;margin:12px 0 0}
-.une .card:first-child p{grid-row:2;color:#1c2027;font-size:18px}
+.une .card:first-child p{grid-row:2;font-size:18px}
 .une .card:first-child .chips{grid-row:3}.une .card:first-child .more{grid-row:4}.une .card:first-child{grid-template-rows:auto auto auto 1fr}
-.une .card:first-child .chips li{background:#1c2027;color:#f5c97f}
-.une .card:first-child .more{color:#1c2027;font-size:16px}
-.une .card:first-child:hover{background:#f6c06a}
+.une .card:first-child .more{font-size:16px}
 
 /* Tous les projets */
 .filters{position:relative;gap:0;border-bottom:1px solid var(--line);margin-bottom:0}
