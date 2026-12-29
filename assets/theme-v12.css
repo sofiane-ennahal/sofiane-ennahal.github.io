@@ -302,4 +302,18 @@ a:hover>.more .fl,a:hover .more2 .fl,a:hover>.fl{transform:translateX(6px)}
 .enjeux .box,.enjeux .box:nth-child(n+4){grid-column:1/-1}
 .pager a{padding:16px;font-size:16px}.pager{gap:12px}
 }
+/* Illustrations de la liste « Tous les projets » : grises, ambre au survol */
+.ill{display:block;width:80px;height:51px;opacity:.7;transition:opacity .2s}
+.ill *{fill:none;stroke:var(--muted);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s,fill .2s}
+.ill .m{opacity:.55}.ill .t{stroke-dasharray:3 4}.ill .d{stroke:var(--bg)}.ill .ap{fill:var(--muted);stroke:none}
+.card:hover .ill{opacity:1}.card:hover .ill .a{stroke:var(--accent)}.card:hover .ill .ap{fill:var(--amb)}
+@media(min-width:721px){
+#all .card{grid-template-columns:80px minmax(0,1fr) minmax(0,1.15fr) 28px;column-gap:28px}
+#all .card .ill{grid-column:1;grid-row:1/4;align-self:center}
+#all .card .eyebrow,#all .card h3{grid-column:2}#all .card p,#all .card .chips{grid-column:3}#all .card .more{grid-column:4}
+}
+@media(max-width:720px){
+#all .card .ill{position:absolute;right:0;top:20px;width:62px;height:40px}
+#all .card .eyebrow,#all .card h3{display:block;padding-right:74px}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
